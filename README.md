@@ -2,10 +2,6 @@
 
 <img src="assets/hero.svg" alt="NazZ — cybersecurity and reverse engineering" width="100%"/>
 
-<a href="https://github.com/nezaazl">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%3E+%D1%80%D0%B0%D0%B7%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%D1%81%D1%8C%2C+%D0%BA%D0%B0%D0%BA+%D0%B2%D1%81%D1%91+%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%BE+%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B8;%3E+reverse+engineering+%C2%B7+web+%C2%B7+windows+internals;%3E+60+%D0%B4%D0%BD%D0%B5%D0%B9+%C2%B7+3+%D1%87%D0%B0%D1%81%D0%B0+%D0%B2+%D0%B4%D0%B5%D0%BD%D1%8C+%C2%B7+%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE+%D0%BB%D0%B5%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BB%D0%B0%D0%B1%D1%8B" alt="typing"/>
-</a>
-
 <img src="https://komarev.com/ghpvc/?username=nezaazl&label=visitors&color=22d3ee&style=flat-square" alt="visitors"/>
 <img src="https://img.shields.io/badge/focus-reverse%20engineering-a78bfa?style=flat-square" alt="focus"/>
 <img src="https://img.shields.io/badge/status-learning%20in%20public-f472b6?style=flat-square" alt="status"/>
@@ -34,10 +30,6 @@ rule:     сначала «почему работает», потом инст�
 
 ### `./now`
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 **Учусь**
 
 - реверс-инжиниринг: asm → PE → x64dbg / Ghidra
@@ -45,18 +37,11 @@ rule:     сначала «почему работает», потом инст�
 - веб: OWASP Top 10 на PortSwigger Academy
 - Windows internals: процессы, токены, Sysinternals
 
-</td>
-<td width="50%" valign="top">
-
 **Строю**
 
 - личное хранилище знаний на 60 дней курса
 - свои утилиты: баннер-граббер, сканер, PE-триаж
 - writeups, которые понятны другому человеку
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -114,13 +99,7 @@ rule:     сначала «почему работает», потом инст�
 
 ### `./build`
 
-<table>
-<tr>
-<td width="46%" valign="top">
-
-**60-дневный vault**
-
-Личная база знаний по курсу: не список ссылок, а система.
+**60-дневный vault** — личная база знаний по курсу: не список ссылок, а система.
 
 - 10 недель, 60 дней, 3 часа в день
 - 7 карт тем (MOC) и 5 шаблонов заметок
@@ -128,29 +107,20 @@ rule:     сначала «почему работает», потом инст�
 - карта слабых мест с баллами и доказательствами
 - линк-чекер: 166 ссылок, 0 битых
 
-</td>
-<td width="54%" valign="top">
-
-**Прогресс**
-
 ```text
-W0  ▰▰▰▰▰▰▰▰▰▰  старт: среда, изоляция, git
-W1  ▱▱▱▱▱▱▱▱▱▱  CLI и сети
-W2  ▱▱▱▱▱▱▱▱▱▱  TCP/IP, DNS, Python
-W3  ▱▱▱▱▱▱▱▱▱▱  nmap, Wireshark, OSINT
-W4  ▱▱▱▱▱▱▱▱▱▱  OWASP, Burp
-W5  ▱▱▱▱▱▱▱▱▱▱  asm, PE, x64dbg
-W6  ▱▱▱▱▱▱▱▱▱▱  Ghidra, IDA
-W7  ▱▱▱▱▱▱▱▱▱▱  .NET, память, эксплуатация
-W8  ▱▱▱▱▱▱▱▱▱▱  ROP, Metasploit, Windows
-W9  ▱▱▱▱▱▱▱▱▱▱  AD, форензика, финальный CTF
+W0  ██████████  старт: среда, изоляция, git
+W1  ░░░░░░░░░░  CLI и сети
+W2  ░░░░░░░░░░  TCP/IP, DNS, Python
+W3  ░░░░░░░░░░  nmap, Wireshark, OSINT
+W4  ░░░░░░░░░░  OWASP, Burp
+W5  ░░░░░░░░░░  asm, PE, x64dbg
+W6  ░░░░░░░░░░  Ghidra, IDA
+W7  ░░░░░░░░░░  .NET, память, эксплуатация
+W8  ░░░░░░░░░░  ROP, Metasploit, Windows
+W9  ░░░░░░░░░░  AD, форензика, финальный CTF
 ```
 
 `1 / 10` · обновляется по мере прохождения
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -177,4 +147,4 @@ W9  ▱▱▱▱▱▱▱▱▱▱  AD, форензика, финальный C
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:a78bfa,100:f472b6&height=90&section=footer" width="100%" alt="footer"/>
+<img src="assets/outro.svg" width="100%" alt="learning in public"/>

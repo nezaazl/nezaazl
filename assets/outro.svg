@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="learning in public">
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="60" y1="30" x2="940" y2="30">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="84%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-300%" width="140%" height="700%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <line x1="60" y1="30" x2="940" y2="30" stroke="url(#line)" stroke-width="6" opacity="0.28" filter="url(#glow)"/>
+  <line x1="60" y1="30" x2="940" y2="30" stroke="url(#line)" stroke-width="2.2"/>
+
+  <circle r="3.4" fill="#f5f3ff" filter="url(#glow)">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M60 30 L940 30"/>
+  </circle>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" text-anchor="middle">
+    <text x="500" y="71" font-size="14" fill="#cbd5e1" letter-spacing="5">LEARNING IN PUBLIC · LEGAL LABS ONLY</text>
+    <text x="500" y="94" font-size="10" fill="#64748b" letter-spacing="3">NOTES · LABS · WRITEUPS · 2026</text>
+  </g>
+</svg>
