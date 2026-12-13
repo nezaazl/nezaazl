@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140" role="img" aria-label="60-дневный план обучения">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="140" fill="#070b16"/>
+  <text x="40" y="34" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#64748b" letter-spacing="3">60-DAY ROADMAP · LEGAL LABS ONLY</text>
+
+  <line x1="48" y1="74" x2="952" y2="74" stroke="#1e2b45" stroke-width="2"/>
+  <line x1="48" y1="74" x2="952" y2="74" stroke="url(#l)" stroke-width="2" stroke-dasharray="70 840" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="910;0" dur="8s" repeatCount="indefinite"/>
+  </line>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="10" fill="#7c8ba3" text-anchor="middle">
+    <g>
+      <circle cx="48" cy="74" r="7" fill="#0b1220" stroke="#22d3ee" stroke-width="2"/>
+      <circle cx="48" cy="74" r="7" fill="none" stroke="#22d3ee" stroke-opacity="0.6">
+        <animate attributeName="r" values="7;16;7" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.6;0;0.6" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <text y="98" fill="#22d3ee">W0</text>
+    </g>
+    <g><circle cx="148" cy="74" r="5" fill="#0b1220" stroke="#38bdf8" stroke-width="2"/><text x="148" y="98">CLI</text></g>
+    <g><circle cx="248" cy="74" r="5" fill="#0b1220" stroke="#60a5fa" stroke-width="2"/><text x="248" y="98">сети</text></g>
+    <g><circle cx="348" cy="74" r="5" fill="#0b1220" stroke="#818cf8" stroke-width="2"/><text x="348" y="98">разведка</text></g>
+    <g><circle cx="448" cy="74" r="5" fill="#0b1220" stroke="#a78bfa" stroke-width="2"/><text x="448" y="98">веб</text></g>
+    <g><circle cx="548" cy="74" r="5" fill="#0b1220" stroke="#c084fc" stroke-width="2"/><text x="548" y="98">реверс I</text></g>
+    <g><circle cx="648" cy="74" r="5" fill="#0b1220" stroke="#e879f9" stroke-width="2"/><text x="648" y="98">реверс II</text></g>
+    <g><circle cx="748" cy="74" r="5" fill="#0b1220" stroke="#f472b6" stroke-width="2"/><text x="748" y="98">реверс III</text></g>
+    <g><circle cx="848" cy="74" r="5" fill="#0b1220" stroke="#fb7185" stroke-width="2"/><text x="848" y="98">эксплуатация</text></g>
+    <g><circle cx="952" cy="74" r="5" fill="#0b1220" stroke="#fda4af" stroke-width="2"/><text x="952" y="98">CTF</text></g>
+  </g>
+</svg>
