@@ -1,51 +1,26 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="NazZ — cybersecurity and reverse engineering" width="100%"/>
+<img src="assets/profile.svg" alt="NazZ — reverse engineering and cybersecurity" width="100%"/>
 
 <img src="https://komarev.com/ghpvc/?username=nezaazl&label=visitors&color=22d3ee&style=flat-square" alt="visitors"/>
 <img src="https://img.shields.io/badge/focus-reverse%20engineering-a78bfa?style=flat-square" alt="focus"/>
-<img src="https://img.shields.io/badge/status-learning%20in%20public-f472b6?style=flat-square" alt="status"/>
+<img src="https://img.shields.io/badge/course-60%20%D0%B4%D0%BD%D0%B5%D0%B9%20%C2%B7%203%20%D1%87%2F%D0%B4%D0%B5%D0%BD%D1%8C-22d3ee?style=flat-square" alt="course"/>
 
 </div>
 
 ---
 
-### `whoami`
+Реверс-инжиниринг и безопасность. Учусь 3 часа в день, 60 дней, на Windows и в WSL2:
+ассемблер, PE, отладчики, сети, OWASP. Разобранное пишу в Obsidian.
 
-```yaml
-name:     NazZ
-role:     security learner · reverse engineering
-mode:     60 days · 3 hours a day · notes in Obsidian
-scope:    own VMs, THM, HTB, PortSwigger, crackmes, CTF
-rule:     сначала «почему работает», потом инструмент
-```
+### Сейчас
 
-Я не коллекционирую эксплойты. Мне интересно, **почему** программа делает то, что делает:
-как байты становятся процессом, как данные становятся кодом, как защита меняет план атаки.
-
-Всё, что я учу, превращается в заметки, схемы и свои мини-инструменты — потому что
-объяснить механизм сложнее, чем повторить команду.
-
----
-
-### `./now`
-
-**Учусь**
-
-- реверс-инжиниринг: asm → PE → x64dbg / Ghidra
+- реверс: asm → PE → x64dbg / Ghidra
 - сети: TCP/IP, DNS, TLS, разбор трафика
-- веб: OWASP Top 10 на PortSwigger Academy
-- Windows internals: процессы, токены, Sysinternals
+- веб: OWASP Top 10, PortSwigger
+- Windows: процессы, токены, Sysinternals
 
-**Строю**
-
-- личное хранилище знаний на 60 дней курса
-- свои утилиты: баннер-граббер, сканер, PE-триаж
-- writeups, которые понятны другому человеку
-
----
-
-### `./toolbox`
+### Инструменты
 
 <div align="center">
 
@@ -80,11 +55,9 @@ rule:     сначала «почему работает», потом инст�
 
 </div>
 
----
+### План
 
-### `./roadmap`
-
-<img src="assets/roadmap.svg" alt="60-day roadmap" width="100%"/>
+<img src="assets/plan.svg" alt="60-day roadmap" width="100%"/>
 
 | Недели | Блок | Что внутри |
 | :---: | --- | --- |
@@ -93,19 +66,16 @@ rule:     сначала «почему работает», потом инст�
 | 3–4 | Разведка и веб | nmap, Wireshark, OWASP, Burp, SQLi, XSS, SSRF, JWT |
 | 5–7 | Реверс-инжиниринг | asm, PE, стек, x64dbg, Ghidra, IDA, dnSpyEx, Cheat Engine |
 | 8 | Эксплуатация | buffer overflow, ROP, ASLR/DEP/canary, Metasploit |
-| 9–10 | «Знают единицы» | Windows internals, AD, Volatility, детект, финальный CTF |
+| 9–10 | Windows и финал | Windows internals, AD, Volatility, детект, CTF |
 
----
+### Vault
 
-### `./build`
+Курс на 60 дней в Obsidian: дни, конспекты, лабы, writeups.
 
-**60-дневный vault** — личная база знаний по курсу: не список ссылок, а система.
-
-- 10 недель, 60 дней, 3 часа в день
-- 7 карт тем (MOC) и 5 шаблонов заметок
-- режим наставника: задача → подсказки по уровням → разбор
-- карта слабых мест с баллами и доказательствами
-- линк-чекер: 166 ссылок, 0 битых
+- 10 недель, 60 дней
+- 7 карт тем и 5 шаблонов заметок
+- задания с подсказками по уровням
+- 166 ссылок, 0 битых
 
 ```text
 W0  ██████████  старт: среда, изоляция, git
@@ -122,24 +92,7 @@ W9  ░░░░░░░░░░  AD, форензика, финальный C
 
 `1 / 10` · обновляется по мере прохождения
 
----
-
-### `./principles`
-
-```diff
-+ понять механизм, потом нажимать кнопки
-+ легальные среды: свои VM, лабы, CTF, bug bounty в scope
-+ каждая ошибка — записанный урок, иначе она вернётся
-- чужой сайт без разрешения
-- «кряки» и сборки инструментов от неизвестных
-- эксплойт без понимания, почему он сработал
-```
-
----
-
 <div align="center">
-
-**`learning in public`** · заметки, лабы и разборы — в приватном vault, всё легальное
 
 <a href="https://github.com/nezaazl?tab=repositories">
   <img src="https://img.shields.io/badge/repositories-18181B?style=for-the-badge&logo=github&logoColor=white" alt="repositories"/>
@@ -147,4 +100,4 @@ W9  ░░░░░░░░░░  AD, форензика, финальный C
 
 </div>
 
-<img src="assets/outro.svg" width="100%" alt="learning in public"/>
+<img src="assets/bottom.svg" width="100%" alt=""/>
